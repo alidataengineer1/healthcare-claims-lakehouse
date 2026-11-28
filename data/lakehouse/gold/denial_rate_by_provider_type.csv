@@ -1,0 +1,9 @@
+provider_type,claims,denied_claims,paid_amount,avg_days_to_submit,denial_rate
+Dental,1096,262,208583.7,9.97,0.2391
+Laboratory,662,153,75367.75,10.52,0.2311
+Pharmacy,1768,356,134930.09,9.91,0.2014
+Physician,2636,407,265044.95,9.78,0.1544
+Clinic,2418,358,276753.42,9.82,0.1481
+Hospital,1136,168,1559810.0,9.87,0.1479
+Rehab & Physio,936,112,91943.81,10.22,0.1197
+Imaging,874,104,328507.23,9.78,0.119
